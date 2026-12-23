@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Poke Card Tracker",
   "description": "A shareable tracker for Pokemon card market prices and PSA 10 upside.",
-  "lastUpdated": "2026-12-23T13:40:35.313Z",
+  "lastUpdated": "2026-12-23T20:08:32.416Z",
   "collections": [
     {
       "id": "michael",
@@ -35,7 +35,7 @@
             "gemRate": 73
           },
           "sourceUpdatedAt": {
-            "tcgplayer": "2026-12-22T14:34:07.013Z"
+            "tcgplayer": "2026-12-23T14:34:06.117Z"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/swsh7-212"
@@ -43,10 +43,10 @@
           "markets": {
             "cardmarket": {
               "unit": "EUR",
-              "trend": 229.86,
-              "average": 254.98,
+              "trend": 273.02,
+              "average": 257.79,
               "low": 80,
-              "updatedAt": "2026-12-22T14:33:53.882Z"
+              "updatedAt": "2026-12-23T14:33:53.483Z"
             }
           }
         },
@@ -63,20 +63,20 @@
           "holo": true,
           "chase": true,
           "prices": {
-            "avgMarket": 341.4,
+            "avgMarket": 338.61,
             "psa10": 2125,
             "psa10Estimated": false
           },
           "sources": {
             "priceCharting": 318,
-            "tcgplayer": 365.2,
+            "tcgplayer": 356.82,
             "pokescope": 341
           },
           "grading": {
             "gemRate": 51
           },
           "sourceUpdatedAt": {
-            "tcgplayer": "2026-12-22T14:34:04.365Z"
+            "tcgplayer": "2026/10/15"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/smp-SM191"
@@ -87,7 +87,7 @@
               "trend": 437.57,
               "average": 433.35,
               "low": 70,
-              "updatedAt": "2026-12-22T14:33:53.816Z"
+              "updatedAt": "2026-12-22T20:22:35.258Z"
             }
           }
         },
@@ -104,20 +104,20 @@
           "holo": true,
           "chase": true,
           "prices": {
-            "avgMarket": 165.55,
+            "avgMarket": 185.86,
             "psa10": 2462.5,
             "psa10Estimated": false
           },
           "sources": {
             "priceCharting": 139,
-            "tcgplayer": 192.1,
+            "tcgplayer": 232.71,
             "pokescope": null
           },
           "grading": {
             "gemRate": 9
           },
           "sourceUpdatedAt": {
-            "tcgplayer": "2026-12-22T14:34:04.365Z"
+            "tcgplayer": "2026/10/15"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/smp-SM241"
@@ -128,7 +128,7 @@
               "trend": 186.85,
               "average": 197.79,
               "low": 60,
-              "updatedAt": "2026-12-22T14:33:53.797Z"
+              "updatedAt": "2026-12-22T20:22:35.248Z"
             }
           }
         },
@@ -145,12 +145,12 @@
           "holo": true,
           "chase": true,
           "prices": {
-            "avgMarket": 192.73,
-            "psa10": 22646.83,
+            "avgMarket": 190.81,
+            "psa10": 22303.42,
             "psa10Estimated": false
           },
           "sources": {
-            "priceCharting": 145,
+            "priceCharting": 139.25,
             "tcgplayer": 259.19,
             "pokescope": 174
           },
@@ -159,7 +159,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/bw11-RC24",
@@ -171,7 +171,7 @@
               "trend": 130.64,
               "average": 141.38,
               "low": 49.99,
-              "updatedAt": "2026-12-22T20:22:35.246Z"
+              "updatedAt": "2026-12-23T14:33:53.483Z"
             }
           }
         },
@@ -188,12 +188,12 @@
           "holo": true,
           "chase": true,
           "prices": {
-            "avgMarket": 152.63,
+            "avgMarket": 152.85,
             "psa10": 8398.08,
             "psa10Estimated": false
           },
           "sources": {
-            "priceCharting": 140.97,
+            "priceCharting": 141.4,
             "tcgplayer": 164.29,
             "pokescope": null
           },
@@ -202,7 +202,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/xyp-XY110",
@@ -231,20 +231,20 @@
           "holo": true,
           "chase": true,
           "prices": {
-            "avgMarket": 172.62,
+            "avgMarket": 169.41,
             "psa10": 1230.2,
             "psa10Estimated": false
           },
           "sources": {
             "priceCharting": 150,
-            "tcgplayer": 199.86,
+            "tcgplayer": 190.24,
             "pokescope": 168
           },
           "grading": {
             "gemRate": 40
           },
           "sourceUpdatedAt": {
-            "tcgplayer": "2026/10/15"
+            "tcgplayer": "2026-12-23T14:34:03.379Z"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/smp-SM169"
@@ -255,7 +255,7 @@
               "trend": 205.04,
               "average": 198.1,
               "low": 60,
-              "updatedAt": "2026-12-22T20:22:35.258Z"
+              "updatedAt": "2026-12-23T14:33:53.415Z"
             }
           }
         },
@@ -286,7 +286,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/swsh8-251",
@@ -298,7 +298,7 @@
               "trend": 100.16,
               "average": 106.53,
               "low": 52,
-              "updatedAt": "2026-12-22T14:33:53.882Z"
+              "updatedAt": "2026-12-22T20:22:35.253Z"
             }
           }
         },
@@ -315,20 +315,20 @@
           "holo": false,
           "chase": false,
           "prices": {
-            "avgMarket": 96.36,
+            "avgMarket": 96.26,
             "psa10": 610,
             "psa10Estimated": false
           },
           "sources": {
             "priceCharting": 85,
-            "tcgplayer": 108.08,
+            "tcgplayer": 107.78,
             "pokescope": 96
           },
           "grading": {
             "gemRate": 53
           },
           "sourceUpdatedAt": {
-            "tcgplayer": "2026/10/15"
+            "tcgplayer": "2026-12-22T20:22:46.151Z"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/smp-SM193"
@@ -339,7 +339,7 @@
               "trend": 138.61,
               "average": 152.1,
               "low": 43.99,
-              "updatedAt": "2026-12-22T14:33:53.783Z"
+              "updatedAt": "2026-12-22T20:22:35.253Z"
             }
           }
         },
@@ -413,7 +413,7 @@
               "trend": 70.46,
               "average": 71.91,
               "low": 39.9,
-              "updatedAt": "2026-12-22T20:22:35.258Z"
+              "updatedAt": "2026-12-22T20:22:35.253Z"
             }
           }
         },
@@ -454,7 +454,7 @@
               "trend": 26.53,
               "average": 17.55,
               "low": 3.89,
-              "updatedAt": "2026-12-22T14:33:53.882Z"
+              "updatedAt": "2026-12-23T14:33:53.441Z"
             }
           }
         },
@@ -495,7 +495,7 @@
               "trend": 65.47,
               "average": 63.07,
               "low": 4.99,
-              "updatedAt": "2026-12-22T14:33:53.795Z"
+              "updatedAt": "2026-12-22T20:22:35.235Z"
             }
           }
         },
@@ -602,7 +602,7 @@
               "trend": 26.36,
               "average": 39.34,
               "low": 14.99,
-              "updatedAt": "2026-12-22T20:22:35.252Z"
+              "updatedAt": "2026-12-22T20:22:35.253Z"
             }
           }
         },
@@ -697,7 +697,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/svp-75",
@@ -763,7 +763,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/sv4-199",
@@ -784,12 +784,12 @@
           "holo": true,
           "chase": true,
           "prices": {
-            "avgMarket": 78.43,
-            "psa10": 228.43,
+            "avgMarket": 79.87,
+            "psa10": 229,
             "psa10Estimated": false
           },
           "sources": {
-            "priceCharting": 71,
+            "priceCharting": 73.87,
             "tcgplayer": 85.86,
             "pokescope": null
           },
@@ -798,7 +798,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/sv7-143",
@@ -819,21 +819,21 @@
           "holo": true,
           "chase": false,
           "prices": {
-            "avgMarket": 92.13,
+            "avgMarket": 96.32,
             "psa10": 590.12,
             "psa10Estimated": false
           },
           "sources": {
             "priceCharting": 84.75,
-            "tcgplayer": 99.51,
+            "tcgplayer": 107.88,
             "pokescope": null
           },
           "grading": {
             "gemRate": 31
           },
           "sourceUpdatedAt": {
-            "priceCharting": "2026-12-22",
-            "tcgplayer": "2026/10/15"
+            "priceCharting": "2026-12-23",
+            "tcgplayer": "2026-12-22T20:22:48.013Z"
           },
           "externalUrls": {
             "priceCharting": "https://www.pricecharting.com/game/pokemon-cosmic-eclipse/reshiram-&-zekrom-gx-157",
@@ -845,7 +845,7 @@
               "trend": 62.29,
               "average": 62.37,
               "low": 20,
-              "updatedAt": "2026-12-22T20:22:35.250Z"
+              "updatedAt": "2026-12-22T20:22:35.235Z"
             }
           },
           "nickname": "Cosmic Eclipse tag team"
@@ -876,7 +876,7 @@
             "gemRate": 30
           },
           "sourceUpdatedAt": {
-            "priceCharting": "2026-12-22",
+            "priceCharting": "2026-12-23",
             "tcgplayer": "2026/10/15"
           },
           "externalUrls": {
@@ -912,8 +912,8 @@
             "gemRate": 9
           },
           "sourceUpdatedAt": {
-            "priceCharting": "2026-12-22",
-            "tcgplayer": "2026-12-22T20:22:46.151Z"
+            "priceCharting": "2026-12-23",
+            "tcgplayer": "2026-12-23T14:34:03.379Z"
           },
           "externalUrls": {
             "priceCharting": "https://www.pricecharting.com/game/pokemon-promo/espeon-&-deoxys-gx-sm240",
@@ -922,10 +922,10 @@
           "markets": {
             "cardmarket": {
               "unit": "EUR",
-              "trend": 95.41,
+              "trend": 91.11,
               "average": 102.24,
               "low": 40,
-              "updatedAt": "2026-12-22T20:22:35.250Z"
+              "updatedAt": "2026-12-23T14:33:53.478Z"
             }
           },
           "nickname": "SM240 promo"
@@ -957,7 +957,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/bwp-BW73",
@@ -992,7 +992,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/swsh9tg-TG05",
@@ -1004,7 +1004,7 @@
               "trend": 11.56,
               "average": 12.26,
               "low": 6.49,
-              "updatedAt": "2026-12-22T20:22:35.246Z"
+              "updatedAt": "2026-12-22T20:22:35.253Z"
             }
           }
         },
@@ -1021,21 +1021,21 @@
           "holo": true,
           "chase": false,
           "prices": {
-            "avgMarket": 6.67,
+            "avgMarket": 6.66,
             "psa10": 109.5,
             "psa10Estimated": false
           },
           "sources": {
             "priceCharting": 6.58,
-            "tcgplayer": 6.76,
+            "tcgplayer": 6.74,
             "pokescope": null
           },
           "grading": {
             "gemRate": null
           },
           "sourceUpdatedAt": {
-            "tcgplayer": "2026-12-22T14:34:06.123Z",
-            "priceCharting": "2026-12-22"
+            "tcgplayer": "2026-12-23T14:34:05.241Z",
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/swshp-SWSH134",
@@ -1047,7 +1047,7 @@
               "trend": 8.93,
               "average": 9.06,
               "low": 3,
-              "updatedAt": "2026-12-22T14:33:53.829Z"
+              "updatedAt": "2026-12-23T14:33:53.415Z"
             }
           }
         },
@@ -1078,7 +1078,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/swsh12pt5gg-GG50",
@@ -1113,7 +1113,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/swsh12pt5gg-GG12",
@@ -1148,7 +1148,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/sma-SV70",
@@ -1169,21 +1169,21 @@
           "holo": true,
           "chase": false,
           "prices": {
-            "avgMarket": 60.72,
+            "avgMarket": 56.87,
             "psa10": 1999.5,
             "psa10Estimated": false
           },
           "sources": {
             "priceCharting": 49.9,
-            "tcgplayer": 71.55,
+            "tcgplayer": 63.84,
             "pokescope": null
           },
           "grading": {
             "gemRate": 21
           },
           "sourceUpdatedAt": {
-            "tcgplayer": "2026-12-22T14:34:03.693Z",
-            "priceCharting": "2026-12-22"
+            "tcgplayer": "2026/10/15",
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/xy9-118",
@@ -1195,7 +1195,7 @@
               "trend": 64.04,
               "average": 71.28,
               "low": 10.99,
-              "updatedAt": "2026-12-22T14:33:53.795Z"
+              "updatedAt": "2026-12-22T20:22:35.252Z"
             }
           }
         },
@@ -1226,7 +1226,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026-12-22T20:22:49.383Z",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/swsh10-167",
@@ -1238,7 +1238,7 @@
               "trend": 74.22,
               "average": 86.11,
               "low": 39.99,
-              "updatedAt": "2026-12-22T20:22:35.235Z"
+              "updatedAt": "2026-12-22T20:22:35.246Z"
             }
           }
         }
@@ -1276,7 +1276,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/sv3pt5-166",
@@ -1418,7 +1418,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/zsv10pt5-95",
@@ -1489,7 +1489,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/sv1-207",
@@ -1559,7 +1559,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/sv8-214",
@@ -1756,12 +1756,12 @@
           "holo": true,
           "chase": false,
           "prices": {
-            "avgMarket": 7.3,
+            "avgMarket": 7.37,
             "psa10": 320,
             "psa10Estimated": false
           },
           "sources": {
-            "priceCharting": 7.11,
+            "priceCharting": 7.25,
             "tcgplayer": 7.49,
             "pokescope": null
           },
@@ -1770,7 +1770,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-21"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/zsv10pt5-132",
@@ -1805,7 +1805,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-21"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/sv6pt5-67",
@@ -1946,7 +1946,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-20"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/zsv10pt5-113",
@@ -2107,12 +2107,12 @@
           "holo": true,
           "chase": false,
           "prices": {
-            "avgMarket": 12.42,
-            "psa10": 206.19,
+            "avgMarket": 12.65,
+            "psa10": 206.1,
             "psa10Estimated": false
           },
           "sources": {
-            "priceCharting": 12.08,
+            "priceCharting": 12.54,
             "tcgplayer": 12.75,
             "pokescope": null
           },
@@ -2121,7 +2121,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-21"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/sv2-228",
@@ -2156,7 +2156,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/sv2-258",
@@ -2226,7 +2226,7 @@
           },
           "sourceUpdatedAt": {
             "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/sv6pt5-71",
@@ -2358,12 +2358,12 @@
           "holo": true,
           "chase": true,
           "prices": {
-            "avgMarket": 759.2,
-            "psa10": 2225,
+            "avgMarket": 781.88,
+            "psa10": 2277.29,
             "psa10Estimated": false
           },
           "sources": {
-            "priceCharting": 654.65,
+            "priceCharting": 700,
             "tcgplayer": 863.75,
             "pokescope": null
           },
@@ -2371,7 +2371,7 @@
             "gemRate": 32
           },
           "sourceUpdatedAt": {
-            "priceCharting": "2026-12-22",
+            "priceCharting": "2026-12-23",
             "tcgplayer": "2026/10/15"
           },
           "externalUrls": {
@@ -2420,7 +2420,7 @@
               "trend": 900.15,
               "average": 886.2,
               "low": 320,
-              "updatedAt": "2026-12-22T20:22:35.258Z"
+              "updatedAt": "2026-12-22T20:22:35.246Z"
             }
           }
         },
@@ -2437,21 +2437,21 @@
           "holo": true,
           "chase": true,
           "prices": {
-            "avgMarket": 1032.73,
-            "psa10": 5470,
+            "avgMarket": 1879.11,
+            "psa10": 4413.64,
             "psa10Estimated": false
           },
           "sources": {
-            "priceCharting": 721.21,
-            "tcgplayer": 1344.25,
+            "priceCharting": 747.82,
+            "tcgplayer": 3010.39,
             "pokescope": null
           },
           "grading": {
             "gemRate": 1
           },
           "sourceUpdatedAt": {
-            "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-21"
+            "tcgplayer": "2026-12-23T14:34:00.891Z",
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/bw8-134",
@@ -2463,7 +2463,7 @@
               "trend": 516.31,
               "average": 275.1,
               "low": 60,
-              "updatedAt": "2026-12-22T14:33:53.813Z"
+              "updatedAt": "2026-12-23T14:33:53.423Z"
             }
           }
         },
@@ -2480,21 +2480,21 @@
           "holo": true,
           "chase": true,
           "prices": {
-            "avgMarket": 409.13,
+            "avgMarket": 400.72,
             "psa10": 4251,
             "psa10Estimated": false
           },
           "sources": {
             "priceCharting": 310.14,
-            "tcgplayer": 508.12,
+            "tcgplayer": 491.29,
             "pokescope": null
           },
           "grading": {
             "gemRate": 3
           },
           "sourceUpdatedAt": {
-            "tcgplayer": "2026/10/15",
-            "priceCharting": "2026-12-22"
+            "tcgplayer": "2026-12-23T14:34:01.068Z",
+            "priceCharting": "2026-12-23"
           },
           "externalUrls": {
             "tcgplayer": "https://prices.pokemontcg.io/tcgplayer/bw10-100",
@@ -2505,8 +2505,8 @@
               "unit": "EUR",
               "trend": 549.39,
               "average": 210,
-              "low": 40,
-              "updatedAt": "2026-12-22T14:33:53.795Z"
+              "low": 35,
+              "updatedAt": "2026-12-23T14:33:53.478Z"
             }
           }
         }
@@ -2527,14 +2527,15 @@
   "updateSummary": {
     "providers": [
       "PokemonTCG",
-      "TCGdex/Cardmarket"
+      "TCGdex/Cardmarket",
+      "PriceCharting/PSA population"
     ],
-    "updatedCards": 50,
-    "pokemonTcgUpdatedCards": 29,
+    "updatedCards": 133,
+    "pokemonTcgUpdatedCards": 34,
     "cardmarketUpdatedCards": 21,
     "cardmarketSkippedCards": 1,
-    "priceChartingUpdatedCards": 0,
-    "gradingUpdatedCards": 0,
-    "failedCards": 45
+    "priceChartingUpdatedCards": 30,
+    "gradingUpdatedCards": 48,
+    "failedCards": 73
   }
 }
